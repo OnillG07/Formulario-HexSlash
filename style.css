@@ -1,0 +1,29 @@
+
+
+.container {
+    border: 10px;
+    background-color: blue;
+    border-radius: 10px;
+    max-width: max;
+    text-align: center;
+}
+
+.miTitulo {
+    color: aqua;
+}
+
+.name {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 10px;
+    border-radius: 5px;
+    background-color: aqua;
+}
+
+.correo {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 10px;
+    border-radius: 5px;
+    background-color: aqua;
+}
+
+
